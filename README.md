@@ -4,11 +4,11 @@ A free offline Android app for chapter-wise maths practice for West Bengal and a
 
 **Download:** [Releases](https://github.com/nobi-indrajit/exammath/releases). The latest APK is on that page and needs no account.
 
-## What is in this build (5.0)
+## What is in this build (5.1)
 
-- 3,830 practice questions across 30 chapters
+- 3,824 practice questions across 30 chapters
 - Five levels in every chapter: Beginner, Easy, Medium, Hard, Expert
-- Four options per question, one correct answer, and a worked solution in Bengali and English for all 3,830 questions
+- Four options per question, one correct answer, and a worked solution in Bengali and English for all 3,824 questions
 - Bengali and English side by side, switchable at any time
 - Practice, timed tests, revision, score history and backup all work offline
 
@@ -131,10 +131,10 @@ Each row looks like this:
 
 `answer` is a zero based index into `options`, so in that row the correct option is the fourth one, 36. `en` holds the English question and then the English solution. `pattern` groups questions of the same shape, and `exact` holds the exact value and its denominator for questions where the answer is a fraction.
 
-The bank for 5.0 has 3,830 rows and its SHA-256 is:
+The bank for 5.1 has 3,824 rows and its SHA-256 is:
 
 ```
-15306b662a1cffc3a1e1d605c951f6fe76ce72e5166a6f5b593e9e98dd3947a3
+c6174f6b66dd9940071fe3375a5ad3218d5a4f3f829dfb3e1784058586fb6d77
 ```
 
 The build refuses any bank with a different hash, which is deliberate: it stops a half edited or half merged bank from being shipped. If you want to change questions, change the bank and the `approvedBankSha` constant in `android/app/build.gradle.kts` and in `build-support/build-local.mjs` together.

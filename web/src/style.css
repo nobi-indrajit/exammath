@@ -180,3 +180,19 @@ html[data-ankapath-theme=dark] .em-formula-sheet{background:#1e303a;color:#e8f4f
 
 /* Settings is not a card holding cards: the rows are the cards. */
 .pyq-settings{border:0!important;background:none!important;border-radius:0!important;padding:0!important;box-shadow:none!important}
+
+/* One rule for the whole legacy shell: a Group is a heading with its content, never a
+   frame around other frames. Screens that still need a container put a card on the
+   thing that carries the information, not around the section. */
+.pyq-shell .offline-group{border:0!important;background:none!important;border-radius:0!important;padding:0!important;box-shadow:none!important;margin:16px 0 0}
+.pyq-shell .offline-group>summary{font-size:1.02rem;font-weight:700;line-height:1.5;min-height:44px;display:flex;align-items:center;gap:.5rem;padding:8px 2px;list-style:none}
+.pyq-shell .offline-group>summary::after{content:'›';margin-inline-start:auto;color:var(--muted);font-weight:700;transform:rotate(90deg);transition:transform .2s}
+.pyq-shell .offline-group[open]>summary::after{transform:rotate(-90deg)}
+
+/* Legacy action buttons follow the app's button language: a pill, a tinted surface,
+   the section's tone for the primary. No default rectangles. */
+.pyq-shell .file-button{border-radius:999px;min-height:46px;padding:10px 18px;font-weight:650;border:1px solid color-mix(in srgb,var(--tone) 34%,transparent);background:color-mix(in srgb,var(--tone) 10%,transparent);color:inherit}
+.pyq-shell .file-button:disabled{opacity:.55}
+.pyq-shell .file-button.primary,.pyq-shell .file-button[data-variant=primary]{background:var(--tone);border-color:var(--tone);color:#fff}
+.pyq-shell .file-button.secondary{border-color:color-mix(in srgb,var(--tone) 46%,transparent)}
+.pyq-shell .file-button.ghost{border-color:transparent;background:none;padding-inline:4px;min-height:40px}

@@ -2,7 +2,7 @@ plugins { id("com.android.application") }
 android {
     namespace = "com.indrajit.exammath"
     compileSdk = 34
-    defaultConfig { applicationId = "com.indrajit.exammath"; minSdk = 24; targetSdk = 34; versionCode = 132; versionName = "5.0" }
+    defaultConfig { applicationId = "com.indrajit.exammath"; minSdk = 24; targetSdk = 34; versionCode = 134; versionName = "5.1" }
     buildTypes { getByName("release") { signingConfig = if (providers.gradleProperty("signRelease").orNull == "true") signingConfigs.getByName("debug") else null; isDebuggable = false } }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
 }
@@ -16,7 +16,7 @@ dependencies {
 }
 
 // Every build refuses stale or split bank inputs before Android bundles or signs them.
-val approvedBankSha = "15306b662a1cffc3a1e1d605c951f6fe76ce72e5166a6f5b593e9e98dd3947a3"
+val approvedBankSha = "c6174f6b66dd9940071fe3375a5ad3218d5a4f3f829dfb3e1784058586fb6d77"
 val assertApprovedBank by tasks.registering(Exec::class) {
     val root = layout.projectDirectory
     val nativeAsset = root.file("src/main/assets/app/practice.json")
@@ -30,7 +30,7 @@ tasks.named("preBuild") { dependsOn(assertApprovedBank) }
 val assertApprovedFeatureAssets by tasks.registering(Exec::class) {
     val root = layout.projectDirectory
     commandLine("node", root.file("assert-ankapath-assets.mjs").asFile.absolutePath,
-        root.file("src/main/assets/app/main.js").asFile.absolutePath, "cfc592c23c50281ea42fc1ae656b7978bf90cf886b7b8baca526425da8729bc6",
-        root.file("src/main/assets/app/main.css").asFile.absolutePath, "280ac10c057b0c881ec50c08b8e31edab2ab6b41abb1cab1b9fcc9ca2f26bc78")
+        root.file("src/main/assets/app/main.js").asFile.absolutePath, "f435aef78ab885657ba603275dcc21cd344e170ac503a96791b99d857c1f79e0",
+        root.file("src/main/assets/app/main.css").asFile.absolutePath, "5e2be83615154b47c3d32a170d859aa750e7c2397a464cc3169d82180a16eebd")
 }
 tasks.named("preBuild") { dependsOn(assertApprovedFeatureAssets) }

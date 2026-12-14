@@ -8,7 +8,7 @@ import {execFileSync} from 'node:child_process';
 
 const root = resolve(process.argv[2] || '..');
 const out = resolve(process.argv[3] || '/tmp/ankapath-build');
-const expected = '15306b662a1cffc3a1e1d605c951f6fe76ce72e5166a6f5b593e9e98dd3947a3';
+const expected = 'c6174f6b66dd9940071fe3375a5ad3218d5a4f3f829dfb3e1784058586fb6d77';
 
 const source = resolve(root, 'web/src/practice.json');
 const entry = resolve(root, 'web/src/main.tsx');

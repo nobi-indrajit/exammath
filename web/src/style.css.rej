@@ -1,0 +1,9 @@
+--- src/style.css
++++ src/style.css
+@@ -91,3 +91,6 @@
+ /* The embedded viewer sizes the frame to content. A frame-relative minimum retains the previous screen height. */
+ html[data-ankapath-theme]:has(.em-ui[data-embedded]),html[data-ankapath-theme]:has(.em-ui[data-embedded]) body,.em-ui[data-embedded],.em-ui[data-embedded] .em-app{min-height:0}
+ .em-ui[data-embedded] .em-app{scroll-margin-top:112px}
++
++.em-ui .em-practice-actions{display:grid;grid-template-columns:minmax(90px,1fr) minmax(0,2fr);gap:10px;align-items:stretch}
++.em-ui .em-practice-actions button{min-height:48px;margin:0;width:100%;white-space:normal}

@@ -1,0 +1,106 @@
+{
+ "fresh-ratio-b1-ratio-missing-term": {
+  "q": "4:7 = 20:x হলে x-এর মান কত?",
+  "enStem": "If 4:7 = 20:x, what is x?",
+  "answer": 1,
+  "options": [
+   "28",
+   "35",
+   "42",
+   "49"
+  ],
+  "en": "Cross-multiply: 4x = 7×20 = 140, so x = 35.",
+  "bn": "আড়াআড়ি গুণে 4x = 7×20 = 140, তাই x = 35।"
+ },
+ "fresh-ratio-b1-ratio-convert-common-unit": {
+  "q": "2 m ও 80 cm-এর অনুপাত সরলতম রূপে কত?",
+  "enStem": "What is the ratio of 2 m to 80 cm in simplest form?",
+  "answer": 0,
+  "options": [
+   "5:2",
+   "2:5",
+   "1:40",
+   "2:1"
+  ],
+  "en": "Use metres instead: 80 cm = 0.8 m. Then 2:0.8 = 10:4 = 5:2.",
+  "bn": "মিটারে করো: 80 সেমি = 0.8 মি। এবার 2:0.8 = 10:4 = 5:2।"
+ },
+ "fresh-ratio-b1-ratio-compare": {
+  "q": "2:5, 3:5, 1:2 ও 7:10-এর মধ্যে কোন অনুপাতের মান সবচেয়ে বেশি?",
+  "enStem": "Which ratio has the greatest value: 2:5, 3:5, 1:2 or 7:10?",
+  "answer": 3,
+  "options": [
+   "2:5",
+   "3:5",
+   "1:2",
+   "7:10"
+  ],
+  "en": "Compare against 7/10 by cross-multiplying: 2×10 < 7×5, 3×10 < 7×5 and 1×10 < 7×2.",
+  "bn": "7/10-এর সঙ্গে আড়াআড়ি গুণ করে তুলনা: 2×10 < 7×5, 3×10 < 7×5, আর 1×10 < 7×2।"
+ },
+ "fresh-mensuration-b1-mensuration-rectangle-area-40-25": {
+  "q": "একটি আয়তাকার মাঠের দৈর্ঘ্য 40 মিটার ও প্রস্থ 25 মিটার। মাঠটির ক্ষেত্রফল কত?",
+  "enStem": "A rectangular field is 40 m long and 25 m wide. What is the area of the field?",
+  "answer": 1,
+  "options": [
+   "130 বর্গ মিটার",
+   "1000 বর্গ মিটার",
+   "65 বর্গ মিটার",
+   "500 বর্গ মিটার"
+  ],
+  "en": "Split the plot into four strips, each 10 m by 25 m. Each covers 250 m², so the whole plot covers 1,000 m².",
+  "bn": "মাঠকে 10 মি × 25 মি মাপের চারটি ভাগে ভাগ করো। প্রতিটির ক্ষেত্রফল 250 বর্গ মি, মোট 1,000 বর্গ মি।"
+ },
+ "fresh-mensuration-b1-mensuration-square-perimeter-side-15": {
+  "q": "একটি বর্গক্ষেত্রের প্রতিটি বাহুর দৈর্ঘ্য 15 সেমি। বর্গক্ষেত্রটির পরিসীমা কত?",
+  "enStem": "Each side of a square is 15 cm. What is the perimeter of the square?",
+  "answer": 3,
+  "options": [
+   "225 সেমি",
+   "30 সেমি",
+   "45 সেমি",
+   "60 সেমি"
+  ],
+  "en": "Travel one horizontal and one vertical side, then repeat: (15+15)+(15+15) = 60 cm.",
+  "bn": "একটি আড়াআড়ি ও একটি লম্ব বাহু ধরে যাও, তারপর বাকি দুটো: (15+15)+(15+15) = 60 সেমি।"
+ },
+ "fresh-mensuration-b1-mensuration-circle-circumference-radius-7": {
+  "q": "একটি বৃত্তের ব্যাসার্ধ 7 সেমি। π = 22/7 ধরে নিলে বৃত্তটির পরিধি কত?",
+  "enStem": "The radius of a circle is 7 cm. Taking π = 22/7, what is the circumference of the circle?",
+  "answer": 0,
+  "options": [
+   "44 সেমি",
+   "22 সেমি",
+   "154 সেমি",
+   "14 সেমি"
+  ],
+  "en": "Use the diameter form: d = 14 cm, so πd = (22/7)×14 = 44 cm.",
+  "bn": "ব্যাস দিয়ে করো: d = 14 সেমি, তাই πd = (22/7)×14 = 44 সেমি।"
+ },
+ "fresh-mensuration-b1-mensuration-triangle-area-base-18-height-10": {
+  "q": "একটি ত্রিভুজের ভূমি 18 সেমি ও উচ্চতা 10 সেমি। ত্রিভুজটির ক্ষেত্রফল কত?",
+  "enStem": "A triangle has a base of 18 cm and a height of 10 cm. What is its area?",
+  "answer": 2,
+  "options": [
+   "180 বর্গ সেমি",
+   "28 বর্গ সেমি",
+   "90 বর্গ সেমি",
+   "45 বর্গ সেমি"
+  ],
+  "en": "Two copies of the triangle form a parallelogram with base 18 cm and height 10 cm. Its area is 180 cm², so one copy is 90 cm².",
+  "bn": "একই ত্রিভুজের দুই কপি মিলে 18 সেমি ভূমি ও 10 সেমি উচ্চতার সামান্তরিক হয়। তার ক্ষেত্রফল 180 বর্গ সেমি, তাই একটি ত্রিভুজের 90 বর্গ সেমি।"
+ },
+ "fresh-mensuration-b1-mensuration-cube-volume-edge-4": {
+  "q": "একটি ঘনকের ধারের দৈর্ঘ্য 4 সেমি। ঘনকটির আয়তন কত?",
+  "enStem": "The edge of a cube is 4 cm. What is the volume of the cube?",
+  "answer": 1,
+  "options": [
+   "16 ঘন সেমি",
+   "64 ঘন সেমি",
+   "96 ঘন সেমি",
+   "48 ঘন সেমি"
+  ],
+  "en": "Think of four 1 cm layers. Each layer has a 4×4 grid of unit cubes, so there are 16+16+16+16 = 64 unit cubes.",
+  "bn": "1 সেমি পুরু চারটি স্তর ভাবো। প্রতি স্তরে 4×4টি একক ঘনক, মোট 16+16+16+16 = 64টি।"
+ }
+}

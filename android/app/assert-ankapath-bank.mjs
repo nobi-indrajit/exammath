@@ -1,0 +1,15 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {isDeepStrictEqual} from 'node:util';
+const hash=x=>createHash('sha256').update(x).digest('hex');
+const [bankPath,bundlePath,nativePath,expected]=process.argv.slice(2);
+if(!/^[a-f0-9]{64}$/.test(expected??''))throw Error('No approved bank SHA-256');
+const bank=readFileSync(bankPath), native=readFileSync(nativePath), js=readFileSync(bundlePath,'utf8');
+const rows=JSON.parse(bank.toString('utf8'));
+if(!Array.isArray(rows)||!rows.length||new Set(rows.map(x=>x.id)).size!==rows.length)throw Error('Invalid or duplicate bank row IDs');
+const matches=[...js.matchAll(/atob\(["']AnkapathBankV1:([A-Za-z0-9+/=]+)["']\.slice\(15\)\)/g)];
+if(matches.length!==1)throw Error(`Expected one consumed inline bank, found ${matches.length}`);
+const inline=Buffer.from(matches[0][1],'base64');
+const actual=[bank,inline,native].map(hash);
+if(actual.some(x=>x!==expected)||!isDeepStrictEqual(JSON.parse(inline.toString('utf8')),rows))throw Error(`Bank SHA mismatch: expected ${expected}, input/inlined/native ${actual.join(' ')}`);
+console.log(`bank rows=${rows.length}\nintended=${actual[0]}\ninlined=${actual[1]}\nnative=${actual[2]}`);

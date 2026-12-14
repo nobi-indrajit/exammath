@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.VIBRATE"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <application android:allowBackup="false" android:label="@string/app_name" android:icon="@mipmap/atlas_launcher" android:roundIcon="@mipmap/atlas_launcher" android:theme="@style/AnkapathTheme" android:usesCleartextTraffic="false">
+    <activity android:name=".MainActivity" android:exported="true" android:theme="@style/AnkapathSplashTheme" android:enableOnBackInvokedCallback="true" android:configChanges="orientation|screenSize|keyboardHidden|uiMode">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+    <receiver android:name=".DailyWidget" android:label="@string/atlas_widget_label" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/atlas_daily_widget"/>
+    </receiver>
+  <activity android:name=".AiSettingsActivity" android:exported="false" android:label="AI" />
+  </application>
+</manifest>

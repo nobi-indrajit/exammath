@@ -1,0 +1,5 @@
+<resources>
+    <string name="atlas_widget_label">আজকের অঙ্ক · Daily Math</string>
+    <string name="atlas_widget_description">আজ একটি অঙ্ক। One maths question a day.</string>
+    <string name="atlas_widget_initial">আজকের অঙ্ক</string>
+</resources>

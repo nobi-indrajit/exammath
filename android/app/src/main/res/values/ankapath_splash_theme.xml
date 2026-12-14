@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The launch window paints the app's own surface with the app icon on it,
+         instead of a black frame, and hands straight over to the first screen. -->
+    <style name="AnkapathSplashTheme" parent="AnkapathTheme">
+        <item name="android:windowBackground">@drawable/ankapath_splash</item>
+    </style>
+</resources>

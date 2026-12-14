@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12 and later: the platform splash, in the app's own colour, with the app icon. -->
+    <style name="AnkapathSplashTheme" parent="AnkapathTheme">
+        <item name="android:windowSplashScreenBackground">@color/ankapath_window</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/atlas_launcher</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/ankapath_window</item>
+    </style>
+</resources>

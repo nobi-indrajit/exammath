@@ -1,0 +1,436 @@
+{
+ "Number system": [
+  {
+   "formula": "Last digit",
+   "bn": "শেষ অঙ্ক বের করতে শুধু শেষ অঙ্কগুলোর গুণ বা ঘাত দেখো। ঘাতের পুনরাবৃত্তি হলে চক্রের দৈর্ঘ্য দিয়ে ভাগশেষ নাও; ভাগশেষ 0 হলে চক্রের শেষটি নাও।",
+   "en": "For a product or power, work with the units digits. For a repeating power cycle, use the exponent's remainder modulo the cycle length; remainder 0 means take the last entry.",
+   "formulaBn": "শেষ অঙ্ক"
+  },
+  {
+   "formula": "a = bq + r, 0 ≤ r < b",
+   "bn": "ধনাত্মক পূর্ণসংখ্যা b দিয়ে ভাগে q ভাগফল ও r ভাগশেষ। 3 বা 9 দিয়ে বিভাজ্যতা পরীক্ষা করতে অঙ্কগুলোর যোগফল দেখো।",
+   "en": "For division by positive integer b, q is the quotient and r the remainder. To test divisibility by 3 or 9, check the sum of the digits.",
+   "formulaBn": "a = bq + r, 0 ≤ r < b"
+  }
+ ],
+ "LCM & HCF": [
+  {
+   "formula": "HCF(a,b) × LCM(a,b) = a × b",
+   "bn": "দুটি ধনাত্মক পূর্ণসংখ্যার জন্য। মৌলিক গুণনীয়কের ছোট ঘাত নিলে গ.সা.গু., বড় ঘাত নিলে ল.সা.গু.। অনুপস্থিত গুণনীয়কের ঘাত 0।",
+   "en": "For two positive integers. Take the smaller prime exponents for HCF and the larger ones for LCM. An absent prime has exponent 0.",
+   "formulaBn": "HCF(a,b) × LCM(a,b) = a × b"
+  },
+  {
+   "formula": "HCF(a,b) = HCF(b,r)",
+   "bn": "b দিয়ে a ভাগ করলে r ভাগশেষ। ভাগশেষ 0 হওয়া পর্যন্ত চালাও; শেষ অশূন্য ভাজকই গ.সা.গু.।",
+   "en": "Here r is the remainder when a is divided by b. Repeat until the remainder is 0; the last nonzero divisor is the HCF.",
+   "formulaBn": "HCF(a,b) = HCF(b,r)"
+  }
+ ],
+ "Fractions & decimals": [
+  {
+   "formula": "a/b ± c/d = (ad ± bc)/(bd)",
+   "bn": "b ও d শূন্য নয়। হর এক হলে শুধু লব যোগ বা বিয়োগ করো।",
+   "en": "b and d must be nonzero. With a common denominator, add or subtract only the numerators.",
+   "formulaBn": "a/b ± c/d = (ad ± bc)/(bd)"
+  },
+  {
+   "formula": "(a/b) ÷ (c/d) = ad/(bc)",
+   "bn": "b, c, d শূন্য নয়।",
+   "en": "b, c and d must be nonzero.",
+   "formulaBn": "(a/b) ÷ (c/d) = ad/(bc)"
+  }
+ ],
+ "Simplification": [
+  {
+   "formula": "Brackets → Powers → × or ÷ → + or −",
+   "bn": "আগে বন্ধনী, তারপর ঘাত। গুণ-ভাগ একই ধাপ, যোগ-বিয়োগও একই ধাপ; প্রতিটি ধাপে বাঁ থেকে ডানে।",
+   "en": "Brackets first, then powers. Multiplication and division share a tier, as do addition and subtraction. Work left to right within each tier.",
+   "formulaBn": "বন্ধনী → ঘাত → × বা ÷ → + বা −"
+  },
+  {
+   "formula": "a(b + c) = ab + ac",
+   "bn": "উল্টো দিকেও কাজে লাগে: 37 × 99 = 37 × (100 − 1)।",
+   "en": "Use the rule in either direction: 37 × 99 = 37 × (100 − 1).",
+   "formulaBn": "a(b + c) = ab + ac"
+  }
+ ],
+ "Surds & Indices": [
+  {
+   "formula": "aᵐaⁿ = a^(m+n); aᵐ/aⁿ = a^(m−n)",
+   "bn": "m, n পূর্ণসংখ্যা এবং a ≠ 0 ধরলে দুটো সূত্রই চলে।",
+   "en": "Both rules work for integer m and n when a ≠ 0.",
+   "formulaBn": "aᵐaⁿ = a^(m+n); aᵐ/aⁿ = a^(m−n)"
+  },
+  {
+   "formula": "√(ab) = √a × √b",
+   "bn": "বাস্তব বর্গমূলের জন্য a,b ≥ 0। √(a²) = abs(a), সব সময় a নয়।",
+   "en": "For real square roots, a,b ≥ 0. The square root of a² is the absolute value of a, not always a.",
+   "formulaBn": "√(ab) = √a × √b"
+  }
+ ],
+ "Squares Cubes & Roots": [
+  {
+   "formula": "(a ± b)² = a² ± 2ab + b²",
+   "bn": "100-এর কাছে হলে সুবিধা: 98² = 10000 − 400 + 4 = 9604।",
+   "en": "Use a nearby round number: 98² = 10000 − 400 + 4 = 9604.",
+   "formulaBn": "(a ± b)² = a² ± 2ab + b²"
+  },
+  {
+   "formula": "(a ± b)³ = a³ ± 3a²b + 3ab² ± b³",
+   "bn": "বিয়োগের ক্ষেত্রে দ্বিতীয় ও চতুর্থ পদ ঋণাত্মক। ঋণাত্মক সংখ্যার ঘনমূলও ঋণাত্মক।",
+   "en": "For subtraction the second and fourth terms are negative. The cube root of a negative number is negative.",
+   "formulaBn": "(a ± b)³ = a³ ± 3a²b + 3ab² ± b³"
+  }
+ ],
+ "Percentage": [
+  {
+   "formula": "p% of x = x × p/100",
+   "bn": "",
+   "en": "",
+   "formulaBn": "x-এর p% = x × p/100"
+  },
+  {
+   "formula": "New/old = (1 + a/100)(1 + b/100)",
+   "bn": "পরপর দুটি শতকরা পরিবর্তনে কমলে ঋণাত্মক চিহ্ন নাও। 20% বৃদ্ধি ও 20% হ্রাসে গুণক 0.96। পুরোনো মান শূন্য নয়।",
+   "en": "For successive changes, use negative rates for decreases. A 20% rise then a 20% fall gives a multiplier of 0.96. The old value must be nonzero.",
+   "formulaBn": "নতুন / পুরোনো = (1 + a/100)(1 + b/100)"
+  }
+ ],
+ "Ratio & proportion": [
+  {
+   "formula": "a:b = c:d ⇔ ad = bc",
+   "bn": "অনুপাত তুলনার আগে একই একক করো; b ও d শূন্য নয়।",
+   "en": "Convert to the same units before taking the ratio; b and d must be nonzero.",
+   "formulaBn": "a:b = c:d ⇔ ad = bc"
+  },
+  {
+   "formula": "Share = total × part/(sum of parts)",
+   "bn": "ধনাত্মক অনুপাতে ভাগ করো। 60 টাকা 2:3-এ ভাগ করলে 24 ও 36।",
+   "en": "For a split in positive ratios, divide by the sum of the parts. Splitting 60 in 2:3 gives 24 and 36.",
+   "formulaBn": "ভাগ = মোট × অংশ/(অংশগুলোর যোগফল)"
+  }
+ ],
+ "Average": [
+  {
+   "formula": "Mean = sum/n",
+   "bn": "n > 0। গড় থেকে মোট = গড় × সংখ্যা। একটি মান d বাড়লে গড় d/n বাড়ে।",
+   "en": "n > 0. To recover the total, multiply the mean by the count. Increasing one value by d increases the mean by d/n.",
+   "formulaBn": "গড় = যোগফল/n"
+  },
+  {
+   "formula": "Combined mean = (n₁m₁ + n₂m₂)/(n₁ + n₂)",
+   "bn": "n₁ + n₂ > 0 হতে হবে। দলের আকার আলাদা হলে দুই গড়ের সরল গড় নিও না।",
+   "en": "Require n₁ + n₂ > 0. If group sizes differ, do not take the simple mean of the two means.",
+   "formulaBn": "সম্মিলিত গড় = (n₁m₁ + n₂m₂)/(n₁ + n₂)"
+  }
+ ],
+ "Profit & loss": [
+  {
+   "formula": "Profit = SP − CP; profit% = (SP − CP)/CP × 100%",
+   "bn": "CP > 0। ক্ষতির ক্ষেত্রে CP − SP নাও। শতকরা লাভ-ক্ষতির ভিত্তি ক্রয়মূল্য। CP ক্রয়মূল্য, SP বিক্রয়মূল্য।",
+   "en": "CP > 0. For a loss use CP − SP. Both rates use cost price as the base. CP is cost price and SP is selling price.",
+   "formulaBn": "লাভ = SP − CP; লাভ% = (SP − CP)/CP × 100%"
+  },
+  {
+   "formula": "SP = CP(1 + r/100)",
+   "bn": "লাভে r ধনাত্মক, ক্ষতিতে ঋণাত্মক। ক্রয়মূল্য বের করতে গুণক দিয়ে ভাগ করো, যদি তা শূন্য না হয়।",
+   "en": "Use positive r for profit and negative r for loss. To recover CP, divide by the multiplier when it is nonzero.",
+   "formulaBn": "SP = CP(1 + r/100)"
+  }
+ ],
+ "Discount": [
+  {
+   "formula": "SP = MP(1 − d/100)",
+   "bn": "0 ≤ d ≤ 100। ছাড়ের ভিত্তি ঘোষিত মূল্য MP, ক্রয়মূল্য নয়। SP হলো বিক্রয়মূল্য।",
+   "en": "Require 0 ≤ d ≤ 100. The discount is based on marked price MP, not cost price. SP is the sale price.",
+   "formulaBn": "SP = MP(1 − d/100)"
+  },
+  {
+   "formula": "Net discount % = a + b − ab/100",
+   "bn": "পরপর দুটি ছাড়ের জন্য, 0 ≤ a,b ≤ 100। 20% ও 10% ছাড়ে মোট ছাড় 28%।",
+   "en": "For two successive discounts, with 0 ≤ a,b ≤ 100. Discounts of 20% and 10% yield 28%, not 30%.",
+   "formulaBn": "মোট ছাড় % = a + b − ab/100"
+  }
+ ],
+ "Simple & compound interest": [
+  {
+   "formula": "SI = P × r × t/100",
+   "bn": "r বার্ষিক হার, t বছর। সুদসহ মোট = P + SI।",
+   "en": "r is the annual percent rate and t is time in years. Total = P + SI.",
+   "formulaBn": "SI = P × r × t/100"
+  },
+  {
+   "formula": "A = P(1 + r/(100m))^(mt)",
+   "bn": "নামমাত্র বার্ষিক হার r, বছরে m বার চক্রবৃদ্ধি এবং mt পূর্ণসংখ্যা। চক্রবৃদ্ধি সুদ = A − P।",
+   "en": "For nominal annual percent rate r and m compounding periods per year, with integer mt. Compound interest = A − P.",
+   "formulaBn": "A = P(1 + r/(100m))^(mt)"
+  }
+ ],
+ "Mixtures": [
+  {
+   "formula": "c = (v₁c₁ + v₂c₂)/(v₁ + v₂)",
+   "bn": "একই এককে মাপো। পরিমাণগুলো সরাসরি যোগ করা যেতে হবে, আর v₁ + v₂ > 0 হতে হবে। c হলো মিশ্রণের ঘনত্ব।",
+   "en": "Use consistent units. The quantities must add directly, with v₁ + v₂ > 0. Here c is the mixture concentration.",
+   "formulaBn": "c = (v₁c₁ + v₂c₂)/(v₁ + v₂)"
+  },
+  {
+   "formula": "Low quantity : high quantity = (high − target):(target − low)",
+   "bn": "লক্ষ্য ঘনত্ব দুই ঘনত্বের মাঝখানে হতে হবে।",
+   "en": "The target concentration must lie strictly between the two concentrations.",
+   "formulaBn": "কম ঘনত্বের পরিমাণ : বেশি ঘনত্বের পরিমাণ = (বেশি − লক্ষ্য):(লক্ষ্য − কম)"
+  }
+ ],
+ "Age": [
+  {
+   "formula": "Age after t years = age now + t",
+   "bn": "অতীতের জন্য t ঋণাত্মক। একই সময়ে হিসাব করলে দুজনের বয়সের পার্থক্য বদলায় না।",
+   "en": "Use negative t for the past. The difference between two ages stays constant when both are measured at the same time.",
+   "formulaBn": "t বছর পর বয়স = এখনকার বয়স + t"
+  },
+  {
+   "formula": "A − B = d; A + B = s ⇒ A = (s+d)/2",
+   "bn": "সূত্রে A ও B একই সময়ের বয়স। পুরোনো অনুপাতকে বর্তমান অনুপাত ধরে নিও না।",
+   "en": "A and B refer to ages at the same time. Do not reuse a past ratio as the current ratio.",
+   "formulaBn": "A − B = d; A + B = s ⇒ A = (s+d)/2"
+  }
+ ],
+ "Partnership": [
+  {
+   "formula": "Profit share ratio = (C₁t₁):(C₂t₂)",
+   "bn": "লাভ মূলধন ও সময়ের গুণফল অনুযায়ী ভাগ হলে এই সূত্র। সময়ের একক একই রাখো।",
+   "en": "Use this if profit is allocated in proportion to capital times duration. Measure both durations in the same units.",
+   "formulaBn": "লাভের ভাগের অনুপাত = (C₁t₁):(C₂t₂)"
+  },
+  {
+   "formula": "Capital-time = C₁t₁ + C₂t₂ + …",
+   "bn": "একজনের মূলধন বদলালে আলাদা সময়ের গুণফল যোগ করো। বেতন বা কমিশনের আলাদা নিয়ম থাকলে আগে তা দেখো।",
+   "en": "When one partner changes capital, add the products across periods. Account for separately agreed salary or commission first.",
+   "formulaBn": "মূলধন × সময় = C₁t₁ + C₂t₂ + …"
+  }
+ ],
+ "Time & work": [
+  {
+   "formula": "Rate = 1/T; work = rate × time",
+   "bn": "একটি পুরো কাজকে 1 ধরো। স্থির হারে একজন T সময়ে কাজ শেষ করলে তার হার 1/T।",
+   "en": "Take the whole job as one unit. If a worker finishes it in T at a constant rate, the rate is 1/T.",
+   "formulaBn": "হার = 1/T; কাজ = হার × সময়"
+  },
+  {
+   "formula": "T together = AB/(A + B)",
+   "bn": "একই কাজ দুই ব্যক্তি আলাদাভাবে A ও B সময়ে করলে, এবং হার একই থাকলে।",
+   "en": "For two workers who take A and B separately on the same task and whose constant rates add when working together.",
+   "formulaBn": "একসঙ্গে সময় = AB/(A + B)"
+  }
+ ],
+ "Pipe & Cistern": [
+  {
+   "formula": "Net rate = sum of inlet rates − sum of outlet rates",
+   "bn": "ট্যাঙ্ক 1 ধরো; প্রতিটি পাইপের হার 1/T। পূর্ণ হওয়ার সময় = বাকি অংশ ÷ ধনাত্মক মোট হার।",
+   "en": "Use one tank as one unit. Each pipe's rate is 1/T. Fill time = remaining fraction ÷ positive net rate.",
+   "formulaBn": "মোট হার = ভরার হারগুলোর যোগফল − খালির হারগুলোর যোগফল"
+  },
+  {
+   "formula": "Net rate = 1/A − 1/B",
+   "bn": "A সময়ে ভরে আর B সময়ে খালি করে। A ≥ B হলে স্থির এই হারে খালি ট্যাঙ্ক পূর্ণ হবে না।",
+   "en": "An inlet fills in A, an outlet empties in B. If A ≥ B, these constant rates cannot fill an empty tank.",
+   "formulaBn": "মোট হার = 1/A − 1/B"
+  }
+ ],
+ "Speed, time & distance": [
+  {
+   "formula": "Distance = speed × time",
+   "bn": "একক মিলিয়ে নাও। km/h থেকে m/s-এ × 5/18; উল্টো দিকে × 18/5।",
+   "en": "Match units. Convert km/h to m/s by multiplying by 5/18; reverse with 18/5.",
+   "formulaBn": "দূরত্ব = গতি × সময়"
+  },
+  {
+   "formula": "Average speed = total distance/total time",
+   "bn": "সমান দূরত্বে ধনাত্মক গতি u,v হলে 2uv/(u+v)। মুখোমুখি এলে আপেক্ষিক গতি u+v, একই দিকে abs(u−v)।",
+   "en": "For equal distances at positive speeds u and v, use 2uv/(u+v). Relative speed is u+v when approaching head-on and the absolute difference in the same direction.",
+   "formulaBn": "গড় গতি = মোট দূরত্ব / মোট সময়"
+  }
+ ],
+ "Boat & Stream": [
+  {
+   "formula": "Downstream = b + s; upstream = b − s",
+   "bn": "b স্থির জলে নৌকার গতি, s স্রোতের গতি। উজানে চলতে b > s।",
+   "en": "b is boat speed in still water and s is stream speed. Going upstream requires b > s.",
+   "formulaBn": "ভাটির গতি = b + s; উজানের গতি = b − s"
+  },
+  {
+   "formula": "b = (down + up)/2; s = (down − up)/2",
+   "bn": "এই সূত্রে ভাটি ও উজানের মান দুটি গতি, দূরত্ব নয়। একক একই রাখো। মোট সময় পেতে প্রতিটি দিকের দূরত্বকে সেই দিকের গতি দিয়ে ভাগ করে সময় দুটি যোগ করো।",
+   "en": "Down and up are speeds, not distances. Match their units. For total travel time, divide each leg’s distance by its own speed, then add the two times.",
+   "formulaBn": "b = (ভাটির গতি + উজানের গতি)/2; s = (ভাটির গতি − উজানের গতি)/2"
+  }
+ ],
+ "Sequence & Series": [
+  {
+   "formula": "AP: aₙ = a + (n − 1)d; Sₙ = n(a + aₙ)/2",
+   "bn": "a প্রথম পদ, d সাধারণ পার্থক্য, n ≥ 1।",
+   "en": "a is the first term, d the common difference and n ≥ 1.",
+   "formulaBn": "সমান্তর ধারা: aₙ = a + (n − 1)d; Sₙ = n(a + aₙ)/2"
+  },
+  {
+   "formula": "GP: aₙ = ar^(n−1); Sₙ = a(1 − rⁿ)/(1 − r)",
+   "bn": "r সাধারণ অনুপাত। r = 1 হলে Sₙ = na।",
+   "en": "r is the common ratio. If r = 1, use Sₙ = na.",
+   "formulaBn": "গুণোত্তর ধারা: aₙ = ar^(n−1); Sₙ = a(1 − rⁿ)/(1 − r)"
+  }
+ ],
+ "Algebra": [
+  {
+   "formula": "(a+b)(a−b) = a²−b²",
+   "bn": "এটাকে বিয়োগফলের বর্গের সঙ্গে গুলিয়ো না: (a−b)² = a²−2ab+b²।",
+   "en": "Do not confuse this with the square of a difference: (a−b)² = a²−2ab+b².",
+   "formulaBn": "(a+b)(a−b) = a²−b²"
+  },
+  {
+   "formula": "ax² + bx + c = 0 ⇒ x = (−b ± √(b² − 4ac))/(2a)",
+   "bn": "a ≠ 0। বাস্তব মূলের জন্য b² − 4ac ≥ 0।",
+   "en": "a ≠ 0. Real roots require b² − 4ac ≥ 0.",
+   "formulaBn": "ax² + bx + c = 0 ⇒ x = (−b ± √(b² − 4ac))/(2a)"
+  }
+ ],
+ "Geometry": [
+  {
+   "formula": "Triangle angle sum = 180°",
+   "bn": "সমতলের ত্রিভুজে তিন কোণের যোগফল 180°। বহিঃকোণ বিপরীত দুই অন্তঃকোণের যোগফল।",
+   "en": "For a plane triangle. An exterior angle equals the sum of the two nonadjacent interior angles.",
+   "formulaBn": "ত্রিভুজের কোণগুলোর যোগফল = 180°"
+  },
+  {
+   "formula": "c² = a² + b²",
+   "bn": "শুধু সমকোণী ত্রিভুজে; c অতিভুজ।",
+   "en": "Only in a right triangle, with c the hypotenuse.",
+   "formulaBn": "c² = a² + b²"
+  }
+ ],
+ "Co-ordinate Geometry": [
+  {
+   "formula": "Distance = √((x₂ − x₁)² + (y₂ − y₁)²)",
+   "bn": "",
+   "en": "",
+   "formulaBn": "দূরত্ব = √((x₂ − x₁)² + (y₂ − y₁)²)"
+  },
+  {
+   "formula": "Slope = (y₂ − y₁)/(x₂ − x₁)",
+   "bn": "x₂ = x₁ হলে উল্লম্ব রেখার ঢাল অসংজ্ঞায়িত।",
+   "en": "A vertical line, where x₂ = x₁, has undefined slope.",
+   "formulaBn": "ঢাল = (y₂ − y₁)/(x₂ − x₁)"
+  }
+ ],
+ "Mensuration": [
+  {
+   "formula": "Circle: A = πr²; C = 2πr",
+   "bn": "ব্যাস দেওয়া থাকলে ব্যাসার্ধ অর্ধেক।",
+   "en": "If given a diameter, halve it to get the radius.",
+   "formulaBn": "বৃত্ত: A = πr²; C = 2πr"
+  },
+  {
+   "formula": "Cylinder: V = πr²h; total area = 2πr(r + h)",
+   "bn": "বন্ধ সমবৃত্তাকার লম্ব চোঙের জন্য। শুধু বাঁকা তলের ক্ষেত্রফল 2πrh।",
+   "en": "For a closed right circular cylinder. Curved surface area alone is 2πrh.",
+   "formulaBn": "চোঙ: V = πr²h; মোট ক্ষেত্রফল = 2πr(r + h)"
+  }
+ ],
+ "Trigonometry": [
+  {
+   "formula": "sin θ = opp/hyp; cos θ = adj/hyp; tan θ = opp/adj",
+   "bn": "সমকোণী ত্রিভুজের সূক্ষ্মকোণ θ-এর সাপেক্ষে বিপরীত ও সন্নিহিত বাহু নাও।",
+   "en": "Use opposite, adjacent and hypotenuse relative to the acute angle θ of a right triangle.",
+   "formulaBn": "sin θ = বিপরীত বাহু / অতিভুজ; cos θ = সন্নিহিত বাহু / অতিভুজ; tan θ = বিপরীত বাহু / সন্নিহিত বাহু"
+  },
+  {
+   "formula": "sin² θ + cos² θ = 1; tan θ = sin θ/cos θ",
+   "bn": "tan θ = sin θ / cos θ তখনই প্রযোজ্য যখন cos θ ≠ 0।",
+   "en": "The ratio for tan requires cos θ ≠ 0.",
+   "formulaBn": "sin² θ + cos² θ = 1; tan θ = sin θ/cos θ"
+  }
+ ],
+ "Data interpretation": [
+  {
+   "formula": "Share % = category/total × 100%",
+   "bn": "মোট শূন্য নয়। পাই চার্টে একই অংশের কোণ = অংশ ÷ মোট × 360°।",
+   "en": "Total must be nonzero. The corresponding pie-chart angle is share × 360° when share is a fraction.",
+   "formulaBn": "অংশ % = অংশ / মোট × 100%"
+  },
+  {
+   "formula": "Percentage points = new % − old %",
+   "bn": "20% থেকে 25% হলো 5 শতাংশ-পয়েন্ট বৃদ্ধি, কিন্তু আগের মানের তুলনায় 25% বৃদ্ধি।",
+   "en": "From 20% to 25% is a rise of 5 percentage points but a 25% relative increase.",
+   "formulaBn": "শতাংশ-পয়েন্ট = নতুন % − পুরোনো %"
+  }
+ ],
+ "Statistics": [
+  {
+   "formula": "Mean = Σ(fx)/Σf",
+   "bn": "f পরিসংখ্যা। fx মানগুলোর যোগফলকে মোট পরিসংখ্যা দিয়ে ভাগ করো; মোট পরিসংখ্যা শূন্য নয়।",
+   "en": "f is frequency. Add the fx values, then divide by the total frequency, which must be nonzero.",
+   "formulaBn": "গড় = Σ(fx)/Σf"
+  },
+  {
+   "formula": "Median (even n) = (x[n/2] + x[n/2+1])/2 (1-based positions)",
+   "bn": "ছোট থেকে বড় সাজানো nটি মানের তালিকায় x[k] হলো 1 থেকে গোনা k-তম মান। n ধনাত্মক জোড় হলে উপরের সূত্র; বিজোড় হলে (n+1)/2-তম মান। মোড হলো সবচেয়ে বেশি বার আসা মান।",
+   "en": "In a sorted list of n observations, x[k] is the kth value, counting from 1. Use the formula above for positive even n. For odd n, use the (n+1)/2 position. A mode is a most frequent value.",
+   "formulaBn": "মধ্যমা (n জোড়) = (x[n/2] + x[n/2+1])/2 (অবস্থান 1 থেকে)"
+  }
+ ],
+ "Permutation & Combination": [
+  {
+   "formula": "nPr = n!/(n − r)!; nCr = nPr/r!",
+   "bn": "n আলাদা বস্তু থেকে পুনরাবৃত্তি ছাড়া rটি, 0 ≤ r ≤ n। সাজানোর ক্রম গুরুত্বপূর্ণ হলে nPr; শুধু বাছাইয়ে nCr।",
+   "en": "For r selections without replacement from n distinct objects, 0 ≤ r ≤ n. Use nPr if order matters, nCr if it does not.",
+   "formulaBn": "nPr = n!/(n − r)!; nCr = nPr/r!"
+  },
+  {
+   "formula": "Repeated arrangements = n!/(a!b!…)",
+   "bn": "a,b,… সমান বস্তুগুলোর আলাদা আলাদা সংখ্যাগণনা; সবগুলো মিলে n। 0! = 1।",
+   "en": "a,b,… are the counts of the groups of identical items, with total n. Also, 0! = 1.",
+   "formulaBn": "একই বস্তুসহ বিন্যাস = n!/(a!b!…)"
+  }
+ ],
+ "Probability": [
+  {
+   "formula": "P(A) = favorable/total",
+   "bn": "সব ফল সমান সম্ভাব্য এবং মোট ফল শূন্য না হলে এই সূত্র প্রযোজ্য। P(not A) = 1 − P(A)।",
+   "en": "Use favorable over total only for equally likely outcomes and a nonzero total. P(not A) = 1 − P(A).",
+   "formulaBn": "P(A) = অনুকূল ফল / মোট ফল"
+  },
+  {
+   "formula": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+   "bn": "A, B স্বাধীন হলে P(A ∩ B) = P(A)P(B)। স্বাধীন আর পরস্পর-বর্জনশীল এক নয়।",
+   "en": "If A and B are independent, P(A ∩ B) = P(A)P(B). Independence and mutual exclusivity are different.",
+   "formulaBn": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)"
+  }
+ ],
+ "Clock, Calendar & Miscellaneous": [
+  {
+   "formula": "Clock angle: D = abs(30h − 5.5m); smaller = min(D,360−D)",
+   "bn": "h হলো 12-ঘণ্টা ঘড়িতে 0–11, m মিনিট 0–59।",
+   "en": "Use h=0–11 on a 12-hour clock and m=0–59 minutes.",
+   "formulaBn": "ঘড়ির কাঁটার কোণ: D = abs(30h − 5.5m); ছোট কোণ = min(D,360−D)"
+  },
+  {
+   "formula": "Weekday shift = days mod 7",
+   "bn": "গ্রেগরিয়ান নিয়মে 4 দিয়ে বিভাজ্য বছর অধিবর্ষ; শতাব্দী বছর 400 দিয়ে বিভাজ্য না হলে অধিবর্ষ নয়।",
+   "en": "Gregorian leap years are divisible by 4, except century years not divisible by 400.",
+   "formulaBn": "বারের সরণ = 7 দিয়ে দিনসংখ্যা ভাগের ভাগশেষ"
+  }
+ ],
+ "Number Series": [
+  {
+   "formula": "Constant difference ⇒ arithmetic pattern",
+   "bn": "পাশাপাশি পদের পার্থক্য দেখো। পার্থক্য সমান না হলে দ্বিতীয় পার্থক্য বা বিজোড়-জোড় অবস্থান আলাদা করে দেখো।",
+   "en": "Check differences between neighboring terms. If they are not constant, inspect second differences or split odd and even positions.",
+   "formulaBn": "সমান পার্থক্য ⇒ সমান্তর ধারা"
+  },
+  {
+   "formula": "Constant ratio ⇒ geometric pattern",
+   "bn": "আগের পদ শূন্য না হলে অনুপাত হিসাব করো। একাধিক নিয়ম মিললে সব দেওয়া পদের সঙ্গে কোনটি মেলে দেখো।",
+   "en": "Calculate ratios only when the preceding term is nonzero. If several rules fit, check each against all given terms.",
+   "formulaBn": "সমান অনুপাত ⇒ গুণোত্তর ধারা"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "fresh-mensuration-b1-mensuration-rectangle-area-40-25": [
+  "rect",
+  "আয়তক্ষেত্র",
+  "Rectangle"
+ ],
+ "fresh-mensuration-e1-mensuration-rectangle-breadth-to-perimeter": [
+  "rect",
+  "আয়তক্ষেত্র",
+  "Rectangle"
+ ],
+ "fresh-mensuration-m1-mensuration-rectangle-ratio-area-to-perimeter": [
+  "rect",
+  "আয়তক্ষেত্র",
+  "Rectangle"
+ ],
+ "fresh-mensuration-b1-mensuration-square-perimeter-side-15": [
+  "square",
+  "বর্গ",
+  "Square"
+ ],
+ "fresh-mensuration-e1-mensuration-square-perimeter-to-area": [
+  "square",
+  "বর্গ",
+  "Square"
+ ],
+ "fresh-mensuration-b1-mensuration-circle-circumference-radius-7": [
+  "radius",
+  "বৃত্ত ও তার ব্যাসার্ধ",
+  "Circle and its radius"
+ ],
+ "fresh-mensuration-e1-mensuration-circle-area-radius-14": [
+  "diameter",
+  "বৃত্ত ও তার ব্যাস",
+  "Circle and its diameter"
+ ],
+ "fresh-mensuration-m1-mensuration-circle-area-to-circumference": [
+  "circle",
+  "বৃত্ত",
+  "Circle"
+ ],
+ "fresh-mensuration-b1-mensuration-triangle-area-base-18-height-10": [
+  "altitude",
+  "ভূমির উপর লম্ব উচ্চতা",
+  "Height perpendicular to the base"
+ ],
+ "fresh-mensuration-e1-mensuration-triangle-base-from-area": [
+  "altitude",
+  "ভূমির উপর লম্ব উচ্চতা",
+  "Height perpendicular to the base"
+ ],
+ "fresh-mensuration-m1-mensuration-isosceles-triangle-area": [
+  "altitude",
+  "ভূমির উপর লম্ব উচ্চতা",
+  "Height perpendicular to the base"
+ ],
+ "fresh-geometry-h1-geometry-isosceles-triangle-area": [
+  "altitude",
+  "ভূমির উপর লম্ব উচ্চতা",
+  "Height perpendicular to the base"
+ ],
+ "fresh-mensuration-e1-mensuration-cuboid-volume-12-10-8": [
+  "box",
+  "আয়তঘন",
+  "Cuboid"
+ ],
+ "fresh-mensuration-m1-mensuration-cuboid-surface-to-height": [
+  "box",
+  "আয়তঘন",
+  "Cuboid"
+ ],
+ "fresh-mensuration-h1-mensuration-cuboid-volume-to-tsa": [
+  "box",
+  "আয়তঘন",
+  "Cuboid"
+ ],
+ "fresh-mensuration-h1-mensuration-cylinder-csa-to-tsa": [
+  "cylinder",
+  "লম্ব বৃত্তাকার চোঙ",
+  "Right circular cylinder"
+ ],
+ "fresh-mensuration-x1-mensuration-cylinder-csa-ratio-to-height": [
+  "cylinder",
+  "লম্ব বৃত্তাকার চোঙ",
+  "Right circular cylinder"
+ ],
+ "fresh-mensuration-h1-mensuration-circle-wire-to-square": [
+  "wire",
+  "একই তার: প্রথমে বৃত্ত, পরে বর্গ",
+  "The same wire, first a circle and then a square"
+ ],
+ "fresh-mensuration-h1-mensuration-square-park-minus-circle-bed": [
+  "bed",
+  "বর্গাকার মাঠের ভিতরে বৃত্তাকার ফুলের বাগান",
+  "Circular flower bed within a square park"
+ ],
+ "fresh-mensuration-x1-mensuration-circle-inside-square": [
+  "inscribed",
+  "বৃত্তটি বর্গের চারটি বাহুকেই ছুঁয়েছে",
+  "The circle touches all four sides of the square"
+ ],
+ "fresh-mensuration-x1-mensuration-open-box-from-sheet": [
+  "sheet",
+  "চার কোণের বর্গ বাদ দিলে বাকিটা বাক্সের জন্য ভাঁজ হবে",
+  "Corner squares removed; the remaining sides fold up"
+ ],
+ "fresh-mensuration-h1-mensuration-cylinder-water-to-tank-depth": [
+  "transfer",
+  "চোঙ থেকে আয়তাকার ট্যাঙ্কে জল ঢালা হচ্ছে",
+  "Water transfers from the cylinder to the rectangular tank"
+ ],
+ "fresh-geometry-b1-geometry-third-angle": [
+  "triangle",
+  "ত্রিভুজের তিনটি অন্তঃকোণ",
+  "Three interior angles of a triangle"
+ ],
+ "fresh-geometry-e1-geometry-angles-in-ratio-triangle": [
+  "triangle",
+  "ত্রিভুজের তিনটি অন্তঃকোণ",
+  "Three interior angles of a triangle"
+ ],
+ "fresh-geometry-m1-geometry-angles-in-a-row": [
+  "triangle",
+  "ত্রিভুজের তিনটি অন্তঃকোণ",
+  "Three interior angles of a triangle"
+ ],
+ "fresh-geometry-x1-geometry-average-angle": [
+  "triangle",
+  "ত্রিভুজের তিনটি অন্তঃকোণ",
+  "Three interior angles of a triangle"
+ ],
+ "fresh-geometry-b1-geometry-angles-on-a-straight-line": [
+  "straight",
+  "সরলরেখায় পাশাপাশি দুটি কোণ",
+  "Adjacent angles on a straight line"
+ ],
+ "fresh-geometry-b1-geometry-vertically-opposite": [
+  "cross",
+  "ছেদকারী দুটি রেখায় বিপ্রতীপ কোণ",
+  "Vertically opposite angles formed by crossing lines"
+ ],
+ "fresh-geometry-b1-geometry-complement": [
+  "right",
+  "সমকোণকে দুটি কোণে ভাগ করা হয়েছে",
+  "A right angle split into two angles"
+ ],
+ "fresh-geometry-b1-geometry-exterior-angle-pentagon": [
+  "pentagon",
+  "পাঁচটি বাহু নিয়ে পঞ্চভুজ",
+  "Five-sided pentagon"
+ ],
+ "fresh-geometry-e1-geometry-exterior-angle": [
+  "exterior",
+  "ত্রিভুজের একটি বাহু বাড়ানো হয়েছে",
+  "One side of the triangle is extended"
+ ],
+ "fresh-geometry-h1-geometry-exterior-angle-ratio": [
+  "exterior",
+  "ত্রিভুজের একটি বাহু বাড়ানো হয়েছে",
+  "One side of the triangle is extended"
+ ],
+ "fresh-geometry-e1-geometry-isosceles-base-angle": [
+  "isosceles",
+  "উপরের শীর্ষে সমান দুই বাহু মিলেছে",
+  "The equal sides meet at the top vertex"
+ ],
+ "fresh-geometry-e1-geometry-angles-around-a-point": [
+  "around",
+  "একটি বিন্দুর চারপাশে চারটি কোণ",
+  "Four angles around a point"
+ ],
+ "fresh-geometry-e1-geometry-rectangle-area-from-diagonal": [
+  "diagonal",
+  "কর্ণটি আয়তক্ষেত্রের বিপরীত কোণ দুটিকে যোগ করেছে",
+  "A diagonal joins opposite corners of the rectangle"
+ ],
+ "fresh-geometry-m1-geometry-cyclic-quadrilateral": [
+  "cyclic",
+  "চতুর্ভুজের চার শীর্ষ বৃত্তের উপর",
+  "All four vertices of the quadrilateral lie on the circle"
+ ],
+ "fresh-geometry-x1-geometry-cyclic-ratio": [
+  "cyclic",
+  "চতুর্ভুজের চার শীর্ষ বৃত্তের উপর",
+  "All four vertices of the quadrilateral lie on the circle"
+ ],
+ "fresh-geometry-m1-geometry-parallel-lines": [
+  "parallel",
+  "একটি রেখা দুটি সমান্তরাল রেখাকে ছেদ করেছে",
+  "One line cuts two parallel lines"
+ ],
+ "fresh-geometry-m1-geometry-tangent-length": [
+  "tangent",
+  "স্পর্শবিন্দুতে ব্যাসার্ধ ও স্পর্শকের মধ্যে সমকোণ",
+  "The radius meets the tangent at right angles"
+ ],
+ "fresh-geometry-h1-geometry-quadrilateral-angles-ratio": [
+  "quad",
+  "চতুর্ভুজের চারটি অন্তঃকোণ",
+  "Four interior angles of a quadrilateral"
+ ],
+ "fresh-geometry-h1-geometry-chord-distance": [
+  "chord",
+  "কেন্দ্র থেকে জ্যার উপর লম্ব",
+  "A perpendicular from the centre to the chord"
+ ],
+ "fresh-geometry-x1-geometry-bisector-angle": [
+  "bisector",
+  "দুটি কোণের সমদ্বিখণ্ডক O বিন্দুতে মিলেছে",
+  "The two angle bisectors meet at O"
+ ],
+ "fresh-geometry-x1-geometry-ring-area": [
+  "ring",
+  "একই কেন্দ্রের দুটি বৃত্ত",
+  "Two circles with the same centre"
+ ],
+ "fresh-mensuration-b1-mensuration-cube-volume-edge-4": [
+  "cube",
+  "ঘনক",
+  "Cube"
+ ],
+ "fresh-mensuration-m1-mensuration-cube-surface-to-volume": [
+  "cube",
+  "ঘনক",
+  "Cube"
+ ]
+}

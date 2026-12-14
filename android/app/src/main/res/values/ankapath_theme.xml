@@ -1,0 +1,7 @@
+<resources>
+    <style name="AnkapathTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ankapath_window</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <color name="ankapath_window">#F6F4FF</color>
+</resources>

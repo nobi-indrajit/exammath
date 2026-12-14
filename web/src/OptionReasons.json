@@ -1,0 +1,232 @@
+{
+ "fresh-ratio-b1-ratio-simplify": {
+  "options": [
+   "2:3",
+   "3:5",
+   "3:4",
+   "4:3"
+  ],
+  "answer": 2,
+  "reasons": [
+   [
+    "2:3 gives 18×3 ≠ 24×2.",
+    "2:3 হলে 18×3 ও 24×2 সমান হতো।"
+   ],
+   [
+    "3:5 gives 18×5 ≠ 24×3.",
+    "3:5 হলে 18×5 ও 24×3 সমান হতো।"
+   ],
+   [
+    "4:3 reverses the terms of the reduced ratio.",
+    "4:3-এ সরল অনুপাতের পদ দুটো উল্টে গেছে।"
+   ]
+  ]
+ },
+ "fresh-ratio-b1-ratio-missing-term": {
+  "options": [
+   "28",
+   "35",
+   "42",
+   "49"
+  ],
+  "answer": 1,
+  "reasons": [
+   [
+    "28 = 7×4, but 4 needs to be multiplied by 5 to reach 20.",
+    "28 পেতে 7-কে 4 দিয়ে গুণ করা হয়েছে; 4 থেকে 20 পেতে গুণক 5।"
+   ],
+   [
+    "42 = 7×6, but 4×6 is 24, not 20.",
+    "42 পেতে 7-কে 6 দিয়ে গুণ করা হয়েছে; 4×6 = 24, 20 নয়।"
+   ],
+   [
+    "49 = 7×7, but 4×7 is 28, not 20.",
+    "49 পেতে 7-কে 7 দিয়ে গুণ করা হয়েছে; 4×7 = 28, 20 নয়।"
+   ]
+  ]
+ },
+ "fresh-ratio-b1-ratio-divide-total": {
+  "options": [
+   "₹72",
+   "₹90",
+   "₹120",
+   "₹108"
+  ],
+  "answer": 3,
+  "reasons": [
+   [
+    "₹72 is two parts, Mina's share.",
+    "₹72 হলো দুই অংশ, অর্থাৎ মিনার ভাগ।"
+   ],
+   [
+    "₹90 is half of ₹180, but the shares are not equal.",
+    "₹90 হলো ₹180-এর অর্ধেক, কিন্তু দুই ভাগ সমান নয়।"
+   ],
+   [
+    "₹120 would leave ₹60 for Mina, giving a 1:2 split.",
+    "₹120 দিলে মিনার জন্য ₹60 থাকে, অর্থাৎ অনুপাত 1:2 হয়।"
+   ]
+  ]
+ },
+ "fresh-ratio-b1-ratio-convert-common-unit": {
+  "options": [
+   "5:2",
+   "2:5",
+   "1:40",
+   "2:1"
+  ],
+  "answer": 0,
+  "reasons": [
+   [
+    "2:5 reverses the order: it compares 80 cm to 200 cm.",
+    "2:5-এ ক্রম উল্টো: 200 সেমির সঙ্গে 80 সেমি নয়, 80 সেমির সঙ্গে 200 সেমির অনুপাত।"
+   ],
+   [
+    "1:40 simplifies the raw numbers 2 and 80 without matching the units.",
+    "1:40-এ একক না মিলিয়ে শুধু 2 আর 80 সরল করা হয়েছে।"
+   ],
+   [
+    "2:1 would compare 200 cm to 100 cm, not to 80 cm.",
+    "2:1 হলে 200 সেমির সঙ্গে 100 সেমির অনুপাত হতো, 80 সেমির সঙ্গে নয়।"
+   ]
+  ]
+ },
+ "fresh-ratio-b1-ratio-compare": {
+  "options": [
+   "2:5",
+   "3:5",
+   "1:2",
+   "7:10"
+  ],
+  "answer": 3,
+  "reasons": [
+   [
+    "2/5 = 0.4, below 7/10 = 0.7.",
+    "2/5 = 0.4, যা 7/10 = 0.7-এর চেয়ে কম।"
+   ],
+   [
+    "3/5 = 0.6, below 7/10 = 0.7.",
+    "3/5 = 0.6, যা 7/10 = 0.7-এর চেয়ে কম।"
+   ],
+   [
+    "1/2 = 0.5, below 7/10 = 0.7.",
+    "1/2 = 0.5, যা 7/10 = 0.7-এর চেয়ে কম।"
+   ]
+  ]
+ },
+ "fresh-mensuration-b1-mensuration-rectangle-area-40-25": {
+  "options": [
+   "130 বর্গ মিটার",
+   "1000 বর্গ মিটার",
+   "65 বর্গ মিটার",
+   "500 বর্গ মিটার"
+  ],
+  "answer": 1,
+  "reasons": [
+   [
+    "130 is the perimeter 2(40+25), measured in metres, not the area.",
+    "130 হলো 2(40+25), অর্থাৎ মিটারে পরিসীমা; ক্ষেত্রফল নয়।"
+   ],
+   [
+    "65 is the sum of the sides 40+25, not their product.",
+    "65 হলো 40+25; ক্ষেত্রফল পেতে যোগ নয়, গুণ করো।"
+   ],
+   [
+    "500 is half of 40×25; no halving is needed for a rectangle.",
+    "500 হলো 40×25-এর অর্ধেক; আয়তক্ষেত্রে অর্ধেক করতে হয় না।"
+   ]
+  ]
+ },
+ "fresh-mensuration-b1-mensuration-square-perimeter-side-15": {
+  "options": [
+   "225 সেমি",
+   "30 সেমি",
+   "45 সেমি",
+   "60 সেমি"
+  ],
+  "answer": 3,
+  "reasons": [
+   [
+    "225 is 15², the area in square centimetres, not the perimeter.",
+    "225 হলো 15², বর্গ সেমিতে ক্ষেত্রফল; পরিসীমা নয়।"
+   ],
+   [
+    "30 counts only two 15 cm sides.",
+    "30 সেমিতে 15 সেমির মাত্র দুইটি বাহু ধরা হয়েছে।"
+   ],
+   [
+    "45 counts only three 15 cm sides.",
+    "45 সেমিতে 15 সেমির মাত্র তিনটি বাহু ধরা হয়েছে।"
+   ]
+  ]
+ },
+ "fresh-mensuration-b1-mensuration-circle-circumference-radius-7": {
+  "options": [
+   "44 সেমি",
+   "22 সেমি",
+   "154 সেমি",
+   "14 সেমি"
+  ],
+  "answer": 0,
+  "reasons": [
+   [
+    "22 is πr; circumference needs 2πr.",
+    "22 হলো πr; পরিধির সূত্র 2πr।"
+   ],
+   [
+    "154 is πr², the area in square centimetres.",
+    "154 হলো πr², বর্গ সেমিতে ক্ষেত্রফল।"
+   ],
+   [
+    "14 cm is the diameter 2r, not the circumference.",
+    "14 সেমি হলো ব্যাস 2r, পরিধি নয়।"
+   ]
+  ]
+ },
+ "fresh-mensuration-b1-mensuration-triangle-area-base-18-height-10": {
+  "options": [
+   "180 বর্গ সেমি",
+   "28 বর্গ সেমি",
+   "90 বর্গ সেমি",
+   "45 বর্গ সেমি"
+  ],
+  "answer": 2,
+  "reasons": [
+   [
+    "180 is the full product 18×10, before halving.",
+    "180 হলো 18×10; অর্ধেক করা হয়নি।"
+   ],
+   [
+    "28 adds base and height instead of taking half their product.",
+    "28 পেতে ভূমি আর উচ্চতা যোগ করা হয়েছে, গুণফলের অর্ধেক নেওয়া হয়নি।"
+   ],
+   [
+    "45 divides 18×10 by 4, but triangle area divides by 2.",
+    "45 পেতে 18×10-কে 4 দিয়ে ভাগ করা হয়েছে; ত্রিভুজের ক্ষেত্রে ভাজক 2।"
+   ]
+  ]
+ },
+ "fresh-mensuration-b1-mensuration-cube-volume-edge-4": {
+  "options": [
+   "16 ঘন সেমি",
+   "64 ঘন সেমি",
+   "96 ঘন সেমি",
+   "48 ঘন সেমি"
+  ],
+  "answer": 1,
+  "reasons": [
+   [
+    "16 is the area of one face, 4², not volume.",
+    "16 হলো একটি তলের ক্ষেত্রফল 4², আয়তন নয়।"
+   ],
+   [
+    "96 is the total surface area 6×4² in square centimetres.",
+    "96 হলো 6×4², বর্গ সেমিতে মোট তলের ক্ষেত্রফল।"
+   ],
+   [
+    "48 equals 12×4, the sum of the edge lengths in centimetres.",
+    "48 হলো 12×4, সেমিতে সব ধারের দৈর্ঘ্যের যোগফল।"
+   ]
+  ]
+ }
+}

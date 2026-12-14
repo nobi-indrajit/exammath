@@ -1,6 +1,6 @@
 # অঙ্কপথ (Ankapath) · ExamMath
 
-An offline Android app for chapter-wise maths practice for West Bengal and all-India competitive exams. It works without an internet connection, runs in Bengali and English, and every question comes with a worked solution.
+A free offline Android app for chapter-wise maths practice for West Bengal and all-India competitive exams. It works without an internet connection, runs in Bengali and English, and every question comes with a worked solution.
 
 **Download:** [Releases](https://github.com/nobi-indrajit/exammath/releases). The latest APK is on that page and needs no account.
 
